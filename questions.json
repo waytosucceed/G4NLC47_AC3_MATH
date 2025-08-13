@@ -1,0 +1,73 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "There are 4 students: Asha, Rani, Meena, and Tara. They want to form a team of 2 students. How many different teams can you make?",
+    "options": ["6", "8", "10", "12"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Jenny is picking out a new skateboard. The board can be white, black, or grey, and the wheels can be green or yellow. How many different combinations does Jenny have to choose from?",
+    "options": ["6", "4", "7", "3"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Asha is picking 2 crayons of red, green, blue, and yellow. How many different color pairs can you choose?",
+    "options": ["6", "8", "10", "12"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "There are 4 sport items: a ball, a disc, a robot, and a puzzle. Jenny wants to put 2 different items in each bag. How many different combinations of toys can you choose?",
+    "options": ["5", "6", "7", "4"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Jenny then asked students ” Which of these do you think is a combination”?",
+    "options": [
+      "Choosing a winner and runner-up",
+      "Picking 2 ice cream flavors to eat",
+      "Arranging books on a shelf",
+      "Choosing first, second, and third place"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Rani has 2 shirts (blue and red) and 2 pants (black and white). She had doubts on the number of different outfits she could make. Could you find the answer?",
+    "options": ["2", "3", "4", "5"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q7",
+    "question": "After sports, Jenny went to a restaurant with her students.Tara is ordering a salad for lunch. He can choose one of tofu or ham to have on the salad. He can also pick one vegetable topping. The vegetable choices are peppers or carrots. How many different combinations can Tara create?",
+    "options": ["5", "4", "2", "6"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Meena ordered 2 types of bread and jam.How many different combinations she can make?<br><img width='30%' src='./question/1.png'>",
+    "options": ["2", "4", "6", "8"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Rani is deciding what to order at the ice cream shop. She can choose a sugar cone or chocolate cone, and she can have chocolate or biscuit dough ice cream. How many different combinations can Rani order?",
+    "options": ["7", "2", "4", "8"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Jenny asked students, “If you have a red shirt, green shirt, and blue jeans, black jeans. How many different combinations of dresses can you make?”",
+    "options": ["2", "4", "6", "8"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Jenny then asked her students. “ If you are choosing 2 flavours of cake from 8 flavours, are you making a combination”?",
+    "options": ["Yes", "No", "Not enough information", "Cannot say"],
+    "correct": 1
+  }
+]
